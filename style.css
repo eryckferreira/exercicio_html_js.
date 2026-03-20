@@ -1,0 +1,52 @@
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;              /* ativa flexbox */
+  justify-content: center;    /* centraliza horizontalmente */
+  align-items: center;        /* centraliza verticalmente */
+  font-family: Arial, sans-serif;
+  color: white;
+  background:
+    radial-gradient(ellipse 60% 30% at center bottom,
+      rgba(255, 255, 255, 0.15) 0%,
+      rgba(255, 255, 255, 0.08) 30%,
+      rgba(255, 255, 255, 0.02) 60%,
+      transparent 100%),
+    linear-gradient(to top,
+      #08061f 0%,
+      #110b2e 25%,
+      #1c1442 55%,
+      #2a1e56 80%,
+      #3a2b6b 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  animation: ambientGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes ambientGlow {
+  0% {
+    filter: brightness(1) saturate(1);
+  }
+  100% {
+    filter: brightness(1.1) saturate(1.1);
+  }
+}
+
+.mensagem {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.positivo {
+  color: lightgreen;
+}
+
+.negativo {
+  color: red;
+}
+
+form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
